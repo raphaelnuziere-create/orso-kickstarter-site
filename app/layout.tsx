@@ -11,6 +11,7 @@ export const viewport = {
 }
 
 export const metadata: Metadata = {
+  metadataBase: new URL('https://orso-story.com'),
   title: 'Orso Story - La peluche qui raconte vos histoires | Kickstarter',
   description: 'Créez des histoires personnalisées qui transmettent vos valeurs. Racontées par la voix de ceux que votre enfant aime. Soutenez-nous sur Kickstarter !',
   keywords: 'peluche connectée, histoires personnalisées, Kickstarter, jouet éducatif, enfant, famille',
