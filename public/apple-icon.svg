@@ -1,0 +1,20 @@
+<svg width="180" height="180" xmlns="http://www.w3.org/2000/svg">
+  <rect width="180" height="180" rx="40" fill="#FFE4B5"/>
+  
+  <!-- Bear face -->
+  <circle cx="90" cy="90" r="50" fill="#8B4513"/>
+  
+  <!-- Ears -->
+  <circle cx="60" cy="60" r="15" fill="#8B4513"/>
+  <circle cx="120" cy="60" r="15" fill="#8B4513"/>
+  
+  <!-- Eyes -->
+  <circle cx="75" cy="85" r="5" fill="#000"/>
+  <circle cx="105" cy="85" r="5" fill="#000"/>
+  
+  <!-- Nose -->
+  <ellipse cx="90" cy="100" rx="7" ry="5" fill="#000"/>
+  
+  <!-- Smile -->
+  <path d="M 80 100 Q 90 110 100 100" stroke="#000" stroke-width="2" fill="none"/>
+</svg>

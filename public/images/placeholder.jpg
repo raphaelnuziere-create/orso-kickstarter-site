@@ -1,0 +1,12 @@
+<!-- Placeholder SVG as base64 -->
+<svg width="800" height="600" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#667eea;stop-opacity:0.3" />
+      <stop offset="100%" style="stop-color:#f093fb;stop-opacity:0.3" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <text x="50%" y="45%" text-anchor="middle" font-size="100" fill="#667eea">🐻</text>
+  <text x="50%" y="60%" text-anchor="middle" font-size="24" fill="#666">Image à venir</text>
+</svg>
